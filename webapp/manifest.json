@@ -149,6 +149,20 @@
                     "route": "DetailsKKObjectPage"
                   }
                 }
+              },
+              "content": {
+                "body": {
+                  "sections": {
+                    "GeoMap": {
+                      "template": "flightkk.ext.fragment.GeoMap",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "GeneralInfo"
+                      },
+                      "title": "Itinerary"
+                    }
+                  }
+                }
               }
             }
           }
